@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <title>VisualVibez — One World. Endless Stories.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">V</span> Visual<span>Vibez</span></a>
+    <span class="tagline">ONE WORLD. ENDLESS STORIES.</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A VIDEO-FIRST SOCIAL UNIVERSE</p>
+      <h1>Every video starts <em>another story.</em></h1>
+      <p class="intro">Discover creators, join conversations and build video response chains from anywhere in the world.</p>
+    </section>
+
+    <section class="auth-card" id="auth-card">
+      <div class="tabs">
+        <button class="tab active" id="show-signup" type="button">Create account</button>
+        <button class="tab" id="show-login" type="button">Sign in</button>
+      </div>
+
+      <form id="signup-form">
+        <label for="display-name">Display name</label>
+        <input id="display-name" type="text" autocomplete="name" maxlength="40" placeholder="Your creator name" required>
+        <label for="signup-email">Email address</label>
+        <input id="signup-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="signup-password">Password</label>
+        <input id="signup-password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+        <button class="primary" type="submit">Create my VisualVibez account</button>
+      </form>
+
+      <form id="login-form" class="hidden">
+        <label for="login-email">Email address</label>
+        <input id="login-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" type="password" autocomplete="current-password" placeholder="Your password" required>
+        <button class="primary" type="submit">Sign in</button>
+      </form>
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+      <p class="fineprint">By creating an account, you agree to use VisualVibez respectfully. Community guidelines and privacy information will be added before public launch.</p>
+    </section>
+
+    <section class="profile-card hidden" id="profile-card">
+      <div class="profile-top">
+        <div class="avatar" id="avatar">V</div>
+        <div>
+          <p class="eyebrow">YOUR CREATOR PROFILE</p>
+          <h2 id="profile-name">Welcome</h2>
+          <p class="muted" id="profile-username"></p>
+        </div>
+      </div>
+      <label for="bio">Your bio</label>
+      <textarea id="bio" rows="3" maxlength="160" placeholder="Tell the world what you're about..."></textarea>
+      <button class="primary" id="save-profile" type="button">Save profile</button>
+      <button class="secondary" id="signout" type="button">Sign out</button>
+    </section>
+
+    <section class="coming-soon">
+      <div><span class="feature-icon">▶</span><h3>Discover</h3><p>Find videos and creators.</p></div>
+      <div><span class="feature-icon">↻</span><h3>Vibez Chains</h3><p>Continue a story with your own video.</p></div>
+      <div><span class="feature-icon">◎</span><h3>Communities</h3><p>Connect through shared interests.</p></div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> VisualVibez · Built for creators everywhere.</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
